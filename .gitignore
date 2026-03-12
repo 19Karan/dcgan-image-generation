@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+venv/
+env/
+.venv/
+
+.DS_Store
+Thumbs.db
+
+.vscode/
+.idea/
+
+*.log
+.env
+
+# model artifacts
+*.h5
+*.pt
+*.pth
+
+# generated images
+outputs/
+generated_images/
